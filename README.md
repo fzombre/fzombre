@@ -21,7 +21,7 @@ A full-stack NBA forecasting platform with game predictions, an MVP model, and a
 
 An NES emulator written from scratch in C++, with the CPU, PPU and APU modelled as independent components on a shared memory bus.
 - Built by: [Frank Zombre](https://github.com/fzombre) · [Jacob Dinkha](https://github.com/jdinkha)
-- [View repo →](https://github.com/fzombre/femu)
+- [View repo →](https://github.com/jdinkha/femu)
 
 ## Toolbox
 
